@@ -1,0 +1,115 @@
+@font-face {
+  font-family: "Cursed Timer ULiL";
+  src: url("fonts/CursedTimerULiL.woff2") format("woff2"),
+       url("fonts/CursedTimerULiL.woff") format("woff"),
+       url("fonts/CursedTimerULiL.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; 
+}
+.scorebordFont{
+    font-family: "Cursed Timer ULiL", "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    margin: 40px;
+    margin-left: 200px;
+    text-align: center;
+    
+}
+.home{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height:250px ;
+    margin: 50px;
+}
+.color-heading{
+    color: #EEEEEE;
+    font-weight: bolder;
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 35.89px;
+    margin-bottom: 20px;
+
+}
+.guest{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height:250px ;
+    margin: 50px;
+}
+
+.home-score{
+    background-color:#080001;
+    color: #F94F6D;
+    width: 155px;
+    height: 120px;
+    /* margin-top:125px ; */
+    /* margin-left: 82px ; */
+    padding: 25px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
+.away-score{
+    background-color:#080001;
+    color: #F94F6D;
+    width: 155px;
+    height: 120px;
+    /* margin-top:125px ; */
+    /* margin-left: 355px ; */
+    padding: 25px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #1B244A;
+    width: 800px;   
+}
+
+.home-btns {
+    height: 45px;
+    width: 155px;
+    margin-top: 10px;
+    /* margin-left: 82px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.away-btns{
+    height: 45px;
+    width: 155px;
+    margin-top: 10px;
+    
+    /* margin-left: 337px;  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly; 
+}
+.btn-bgColor{
+    color: #9AABD8;
+    border: 1px solid #9AABD8;
+    background-color: transparent;
+    border-radius: 5px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly; 
+    font-size: 20px;
+}
